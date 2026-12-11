@@ -1,0 +1,4 @@
+- Tech Stack: Python 3.10+, pandas, numpy, scikit-learn, matplotlib, seaborn, plotly, streamlit, joblib.
+- Reproducibility: Always use `random_state=42` for data generation, train/test splits, and models.
+- Data Leakage Prevention: Never include `final_score` as an input feature when training the `pass_fail` classification model.
+- Code Quality: Write modular functions with type hints, docstrings, and PEP-8 formatting.

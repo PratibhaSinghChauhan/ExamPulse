@@ -1,0 +1,46 @@
+{
+  "regression": {
+    "LinearRegression": {
+      "MAE": 3.376990679933331,
+      "RMSE": 4.409558368388483,
+      "R2": 0.8451844840163697
+    },
+    "RandomForestRegressor": {
+      "MAE": 2.6542150000000104,
+      "RMSE": 3.3953596229511107,
+      "R2": 0.9082098979133383
+    }
+  },
+  "classification": {
+    "LogisticRegression": {
+      "Accuracy": 0.8866666666666667,
+      "Precision": 0.9068627450980392,
+      "Recall": 0.925,
+      "F1": 0.9158415841584159,
+      "ROC_AUC": 0.9480000000000001
+    },
+    "RandomForestClassifier": {
+      "Accuracy": 0.91,
+      "Precision": 0.909952606635071,
+      "Recall": 0.96,
+      "F1": 0.9343065693430657,
+      "ROC_AUC": 0.95765
+    }
+  },
+  "best_regressor": "RandomForestRegressor",
+  "best_classifier": "RandomForestClassifier",
+  "random_forest_feature_importances": {
+    "regressor": {
+      "study_hours": 0.44249544626605597,
+      "attendance_pct": 0.14498126916402138,
+      "previous_score": 0.18502865156049011,
+      "sleep_hours": 0.22749463300943254
+    },
+    "classifier": {
+      "study_hours": 0.37822742826189676,
+      "attendance_pct": 0.17463872975804373,
+      "previous_score": 0.20694635334242253,
+      "sleep_hours": 0.240187488637637
+    }
+  }
+}
